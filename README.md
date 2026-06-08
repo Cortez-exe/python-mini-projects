@@ -27,7 +27,6 @@ This project collection was built to:
 - Strengthen Python fundamentals
 - Improve problem-solving and logical thinking
 - Practice real-world project structuring
-- Build a GitHub portfolio for internships and entry-level roles
 
 ---
 
